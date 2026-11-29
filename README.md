@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【Grand Theft Auto VI】thinks she's on the team... (part 4) #calliolive](https://www.youtube.com/watch?v=Pg8v_b0tLS0)
+🔴 LIVE (title) - [【Grand Theft Auto VI】i blew our son's tuition on tattoos... (part 5) #calliolive](https://www.youtube.com/watch?v=TrZjgfRB9Q0)
 
-![封面](https://i3.ytimg.com/vi/Pg8v_b0tLS0/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/TrZjgfRB9Q0/maxresdefault.jpg)
 
 ---
 
