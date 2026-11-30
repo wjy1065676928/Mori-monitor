@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【Grand Theft Auto VI】i blew our son's tuition on tattoos... (part 5) #calliolive](https://www.youtube.com/watch?v=TrZjgfRB9Q0)
+🔴 LIVE (title) - [【Elden Ring: Nightreign】weathering the storm with friends!! #calliolive](https://www.youtube.com/watch?v=XSus1owhvgk)
 
-![封面](https://i3.ytimg.com/vi/TrZjgfRB9Q0/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/XSus1owhvgk/maxresdefault.jpg)
 
 ---
 
