@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🎬 NEW VIDEO - [the betrayal of gigi murin #holodori #hololive #vtuber #anime #animation](https://www.youtube.com/shorts/GqZ_hS2HyNw)
+🔴 LIVE (title) - [【ZELDA: MAJORA'S MASK】I'm John Majora. (part 10) #calliolive](https://www.youtube.com/watch?v=hnUFdZK8Lyw)
 
-![封面](https://i3.ytimg.com/vi/GqZ_hS2HyNw/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/hnUFdZK8Lyw/maxresdefault.jpg)
 
 ---
 
