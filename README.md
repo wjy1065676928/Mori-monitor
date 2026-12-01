@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【Elden Ring: Nightreign】weathering the storm with friends!! #calliolive](https://www.youtube.com/watch?v=XSus1owhvgk)
+🎬 NEW VIDEO - [the betrayal of gigi murin #holodori #hololive #vtuber #anime #animation](https://www.youtube.com/shorts/GqZ_hS2HyNw)
 
-![封面](https://i3.ytimg.com/vi/XSus1owhvgk/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/GqZ_hS2HyNw/maxresdefault.jpg)
 
 ---
 
