@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【ZELDA: MAJORA'S MASK】I'm John Majora. (part 10) #calliolive](https://www.youtube.com/watch?v=hnUFdZK8Lyw)
+🔴 LIVE (title) - [【ZELDA: MAJORA'S MASK】fly me to the moon... (finale) #calliolive](https://www.youtube.com/watch?v=fgw9o7eMFz8)
 
-![封面](https://i3.ytimg.com/vi/hnUFdZK8Lyw/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/fgw9o7eMFz8/maxresdefault.jpg)
 
 ---
 
