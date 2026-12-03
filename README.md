@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【ZELDA: MAJORA'S MASK】fly me to the moon... (finale) #calliolive](https://www.youtube.com/watch?v=fgw9o7eMFz8)
+🔴 LIVE (title) - [【Grand Theft Auto VI】loads a money (part 6) #calliolive](https://www.youtube.com/watch?v=YxKZbLP6fOk)
 
-![封面](https://i3.ytimg.com/vi/fgw9o7eMFz8/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/YxKZbLP6fOk/maxresdefault.jpg)
 
 ---
 
