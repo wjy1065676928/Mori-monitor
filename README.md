@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【ZELDA: MAJORA'S MASK】fly me to the moon... (finale) #calliolive](https://www.youtube.com/watch?v=fgw9o7eMFz8)
+🔴 LIVE (title) - [【GOD HAND】the final punch. #calliolive](https://www.youtube.com/watch?v=QznxQZb0MBw)
 
-![封面](https://i3.ytimg.com/vi/fgw9o7eMFz8/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/QznxQZb0MBw/maxresdefault.jpg)
 
 ---
 
