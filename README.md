@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【Grand Theft Auto VI】no rest for tha wicked!! (part 7) #calliolive](https://www.youtube.com/watch?v=pKSiIDwqmAE)
+🔴 LIVE (title) - [【DUNGEON DIVE!】I Made An Adventure For My Friends!! + BIG ANNOUNCEMENT!! #calliolive](https://www.youtube.com/watch?v=Me4iBZVrvqE)
 
-![封面](https://i3.ytimg.com/vi/pKSiIDwqmAE/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/Me4iBZVrvqE/maxresdefault.jpg)
 
 ---
 
