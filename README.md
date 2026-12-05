@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【GOD HAND】the final punch. #calliolive](https://www.youtube.com/watch?v=QznxQZb0MBw)
+🔴 LIVE (title) - [【Grand Theft Auto VI】no rest for tha wicked!! (part 7) #calliolive](https://www.youtube.com/watch?v=pKSiIDwqmAE)
 
-![封面](https://i3.ytimg.com/vi/QznxQZb0MBw/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/pKSiIDwqmAE/maxresdefault.jpg)
 
 ---
 
