@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【DUNGEON DIVE!】I Made An Adventure For My Friends!! + BIG ANNOUNCEMENT!! #calliolive](https://www.youtube.com/watch?v=Me4iBZVrvqE)
+🔴 LIVE (title) - [【ZELDA: OCARINA OF TIME Remake】worth the wait...?? (part 1) #calliolive](https://www.youtube.com/watch?v=33OAHv70iio)
 
-![封面](https://i3.ytimg.com/vi/Me4iBZVrvqE/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/33OAHv70iio/maxresdefault.jpg)
 
 ---
 
