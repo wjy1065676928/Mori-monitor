@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【ZELDA: OCARINA OF TIME Remake】worth the wait...?? (part 1) #calliolive](https://www.youtube.com/watch?v=33OAHv70iio)
+🔴 LIVE (title) - [【GOD HAND】the final punch. #calliolive](https://www.youtube.com/watch?v=QznxQZb0MBw)
 
-![封面](https://i3.ytimg.com/vi/33OAHv70iio/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/QznxQZb0MBw/maxresdefault.jpg)
 
 ---
 
