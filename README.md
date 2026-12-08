@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【GOD HAND】the final punch. #calliolive](https://www.youtube.com/watch?v=QznxQZb0MBw)
+🔴 LIVE (title) - [【DUNGEON DIVE!】I Made An Adventure For My Friends!! + BIG ANNOUNCEMENT!! #calliolive](https://www.youtube.com/watch?v=Me4iBZVrvqE)
 
-![封面](https://i3.ytimg.com/vi/QznxQZb0MBw/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/Me4iBZVrvqE/maxresdefault.jpg)
 
 ---
 
