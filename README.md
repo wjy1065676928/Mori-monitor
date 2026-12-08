@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【member's only】REFUSING to look......for now #calliolive](https://www.youtube.com/watch?v=PHuDBsC39KQ)
+🔴 LIVE (title) - [【DUNGEON DIVE!】I Made An Adventure For My Friends!! + BIG ANNOUNCEMENT!! #calliolive](https://www.youtube.com/watch?v=Me4iBZVrvqE)
 
-![封面](https://i3.ytimg.com/vi/PHuDBsC39KQ/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/Me4iBZVrvqE/maxresdefault.jpg)
 
 ---
 
