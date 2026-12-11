@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🎬 NEW VIDEO - [VIZ Holiday Mystery Manga & Anime Unboxing! with Ina and Shiori! #sponsored](https://www.youtube.com/watch?v=r-DJ0u8xrEM)
+🎬 NEW VIDEO - [lock in, fuwawa #anime #animation #hololive #vtuber](https://www.youtube.com/shorts/6Xdk1mwBSEM)
 
-![封面](https://i3.ytimg.com/vi/r-DJ0u8xrEM/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/6Xdk1mwBSEM/maxresdefault.jpg)
 
 ---
 
