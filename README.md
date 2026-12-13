@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🎬 NEW VIDEO - [lock in, fuwawa #anime #animation #hololive #vtuber](https://www.youtube.com/shorts/6Xdk1mwBSEM)
+🎬 NEW VIDEO - [calli lives for vivi ragebait #anime #animation #hololive #flowglow #vtuber](https://www.youtube.com/shorts/94OnjTjp3mE)
 
-![封面](https://i3.ytimg.com/vi/6Xdk1mwBSEM/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/94OnjTjp3mE/maxresdefault.jpg)
 
 ---
 
