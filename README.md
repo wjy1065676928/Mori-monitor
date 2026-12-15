@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【hi】just checking in! #calliolive](https://www.youtube.com/watch?v=3D1Ly_uwZWw)
+🎬 NEW VIDEO - [scrublord mori plays an EASY game… #hololive #storytime #anime #vtuberclips](https://www.youtube.com/shorts/Hun4ZmaZNQQ)
 
-![封面](https://i3.ytimg.com/vi/3D1Ly_uwZWw/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/Hun4ZmaZNQQ/maxresdefault.jpg)
 
 ---
 
