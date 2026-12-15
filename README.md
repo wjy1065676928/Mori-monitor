@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🎬 NEW VIDEO - [calli lives for vivi ragebait #anime #animation #hololive #flowglow #vtuber](https://www.youtube.com/shorts/94OnjTjp3mE)
+🔴 LIVE (title) - [【hi】just checking in! #calliolive](https://www.youtube.com/watch?v=3D1Ly_uwZWw)
 
-![封面](https://i3.ytimg.com/vi/94OnjTjp3mE/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/3D1Ly_uwZWw/maxresdefault.jpg)
 
 ---
 
