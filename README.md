@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🎬 NEW VIDEO - [scrublord mori plays an EASY game… #hololive #storytime #anime #vtuberclips](https://www.youtube.com/shorts/Hun4ZmaZNQQ)
+🎬 NEW VIDEO - [I never give up. #anime #hololive #animation #storytime #vtuber](https://www.youtube.com/shorts/0pO2RgHeGdA)
 
-![封面](https://i3.ytimg.com/vi/Hun4ZmaZNQQ/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/0pO2RgHeGdA/maxresdefault.jpg)
 
 ---
 
