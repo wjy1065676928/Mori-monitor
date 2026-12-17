@@ -1,6 +1,6 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【MARIO KART 8 DELUXE】season's beatings from the mori family #calliolive](https://www.youtube.com/watch?v=oEXiPj9JgWQ)
+🔴 LIVE (title) - [【MARIO KART 8 DELUXE】mario kart asmr #calliolive](https://www.youtube.com/watch?v=oEXiPj9JgWQ)
 
 ![封面](https://i3.ytimg.com/vi/oEXiPj9JgWQ/maxresdefault.jpg)
 
