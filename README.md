@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🎬 NEW VIDEO - [death and tax fraud #hololive #anime #story #vtuberclips #vtuber](https://www.youtube.com/shorts/m-nbOm6m-08)
+🔴 LIVE (title) - [【MARIO KART 8 DELUXE】the strong, silent type!! #calliolive 【 #ホロ年末CUP2026 】](https://www.youtube.com/watch?v=VlVQVB21kT4)
 
-![封面](https://i3.ytimg.com/vi/m-nbOm6m-08/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/VlVQVB21kT4/maxresdefault.jpg)
 
 ---
 
