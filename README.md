@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🎬 NEW VIDEO - [I never give up. #anime #hololive #animation #storytime #vtuber](https://www.youtube.com/shorts/0pO2RgHeGdA)
+🔴 LIVE (title) - [【MARIO KART 8 DELUXE】season's beatings from the mori family #calliolive](https://www.youtube.com/watch?v=oEXiPj9JgWQ)
 
-![封面](https://i3.ytimg.com/vi/0pO2RgHeGdA/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/oEXiPj9JgWQ/maxresdefault.jpg)
 
 ---
 
