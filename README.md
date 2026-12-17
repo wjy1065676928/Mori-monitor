@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【MARIO KART 8 DELUXE】mario kart asmr #calliolive](https://www.youtube.com/watch?v=oEXiPj9JgWQ)
+🎬 NEW VIDEO - [death and tax fraud #hololive #anime #story #vtuberclips #vtuber](https://www.youtube.com/shorts/m-nbOm6m-08)
 
-![封面](https://i3.ytimg.com/vi/oEXiPj9JgWQ/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/m-nbOm6m-08/maxresdefault.jpg)
 
 ---
 
