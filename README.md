@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【MARIO KART 8 DELUXE】the strong, silent type!! #calliolive 【 #ホロ年末CUP2026 】](https://www.youtube.com/watch?v=VlVQVB21kT4)
+🎬 NEW VIDEO - [rock fears reaper…. #hololive #anime #animation #vtuber #envtuber](https://www.youtube.com/shorts/t_G3zw2ld3E)
 
-![封面](https://i3.ytimg.com/vi/VlVQVB21kT4/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/t_G3zw2ld3E/maxresdefault.jpg)
 
 ---
 
