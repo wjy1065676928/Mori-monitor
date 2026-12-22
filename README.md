@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🎬 NEW VIDEO - [rock fears reaper…. #hololive #anime #animation #vtuber #envtuber](https://www.youtube.com/shorts/t_G3zw2ld3E)
+🎬 NEW VIDEO - [Mori asks Gigi “the gacha question”…. #hololive #envtuber #vtuberclips #holoen #gigimurin](https://www.youtube.com/shorts/V7sg0StHFEg)
 
-![封面](https://i3.ytimg.com/vi/t_G3zw2ld3E/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/V7sg0StHFEg/maxresdefault.jpg)
 
 ---
 
