@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🎬 NEW VIDEO - [Mori asks Gigi “the gacha question”…. #hololive #envtuber #vtuberclips #holoen #gigimurin](https://www.youtube.com/shorts/V7sg0StHFEg)
+🎬 NEW VIDEO - [my gacha luck is EVIL……… #hololive #holodori #gacha #vtuber #anime #envtuber](https://www.youtube.com/shorts/gb5Bn0BlOJI)
 
-![封面](https://i3.ytimg.com/vi/V7sg0StHFEg/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/gb5Bn0BlOJI/maxresdefault.jpg)
 
 ---
 
