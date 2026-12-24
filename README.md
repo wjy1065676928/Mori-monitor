@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🎬 NEW VIDEO - [Here’s a little sneak peak at the exclusive Mori Calliope mystery box from @StylinBoxes!!! #pr](https://www.youtube.com/shorts/7RiD_rDWGe8)
+🎬 NEW VIDEO - [mori Christmas to all! except that weird cat…… #hololive #animation #anime](https://www.youtube.com/shorts/7GW51rTT38g)
 
-![封面](https://i3.ytimg.com/vi/7RiD_rDWGe8/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/7GW51rTT38g/maxresdefault.jpg)
 
 ---
 
