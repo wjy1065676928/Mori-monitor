@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🎬 NEW VIDEO - [my gacha luck is EVIL……… #hololive #holodori #gacha #vtuber #anime #envtuber](https://www.youtube.com/shorts/gb5Bn0BlOJI)
+🎬 NEW VIDEO - [Here’s a little sneak peak at the exclusive Mori Calliope mystery box from @StylinBoxes!!! #pr](https://www.youtube.com/shorts/7RiD_rDWGe8)
 
-![封面](https://i3.ytimg.com/vi/gb5Bn0BlOJI/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/7RiD_rDWGe8/maxresdefault.jpg)
 
 ---
 
