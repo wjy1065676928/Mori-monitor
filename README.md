@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🎬 NEW VIDEO - [mori Christmas to all! except that weird cat…… #hololive #animation #anime](https://www.youtube.com/shorts/7GW51rTT38g)
+🔴 LIVE (title) - [【member's only】some merriment and post-holiday hangout. #calliolive](https://www.youtube.com/watch?v=28_1WZjrdro)
 
-![封面](https://i3.ytimg.com/vi/7GW51rTT38g/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/28_1WZjrdro/maxresdefault.jpg)
 
 ---
 
