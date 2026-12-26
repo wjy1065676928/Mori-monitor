@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【member's only】some merriment and post-holiday hangout. #calliolive](https://www.youtube.com/watch?v=28_1WZjrdro)
+🎬 NEW VIDEO - [the scone incident #storytime #hololive #anime #animation #vtuber #envtuber](https://www.youtube.com/shorts/yUzlhmHSmzU)
 
-![封面](https://i3.ytimg.com/vi/28_1WZjrdro/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/yUzlhmHSmzU/maxresdefault.jpg)
 
 ---
 
