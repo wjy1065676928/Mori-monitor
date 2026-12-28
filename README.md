@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🎬 NEW VIDEO - [the scone incident #storytime #hololive #anime #animation #vtuber #envtuber](https://www.youtube.com/shorts/yUzlhmHSmzU)
+🔴 LIVE (title) - [【KINGDOM HEARTS -HD 1.5+2.5 ReMIX-】この世界が、本当に、本物なのか。pt. 1 (日本語) ※ネタバレあり#calliolive](https://www.youtube.com/watch?v=GX82k2GejDs)
 
-![封面](https://i3.ytimg.com/vi/yUzlhmHSmzU/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/GX82k2GejDs/maxresdefault.jpg)
 
 ---
 
