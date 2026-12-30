@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🎬 NEW VIDEO - [glamping…in the Congo?? #hololive #anime #animation #storytime #chadcast #vtuber](https://www.youtube.com/shorts/YSIb4V9R24I)
+🔴 LIVE (title) - [【HANDCAM】keyboard typin'!! typin' on the mori board!! #calliolive #pr #ふもコレ](https://www.youtube.com/watch?v=fqyIq3XmuWw)
 
-![封面](https://i3.ytimg.com/vi/YSIb4V9R24I/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/fqyIq3XmuWw/maxresdefault.jpg)
 
 ---
 
