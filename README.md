@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【HANDCAM】keyboard typin'!! typin' on the mori board!! #calliolive #pr #ふもコレ](https://www.youtube.com/watch?v=fqyIq3XmuWw)
+🔴 LIVE (title) - [【agreeee】mori calliope dies for your sins #calliolive](https://www.youtube.com/watch?v=IS8w6kNHzIA)
 
-![封面](https://i3.ytimg.com/vi/fqyIq3XmuWw/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/IS8w6kNHzIA/maxresdefault.jpg)
 
 ---
 
