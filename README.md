@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【agreeee】mori calliope dies for your sins #calliolive](https://www.youtube.com/watch?v=IS8w6kNHzIA)
+🔴 LIVE (title) - [【HAPPY NEW YEAR 2027】Shrine Visit and Singing!! #calliolive](https://www.youtube.com/watch?v=3apWIm330no)
 
-![封面](https://i3.ytimg.com/vi/IS8w6kNHzIA/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/3apWIm330no/maxresdefault.jpg)
 
 ---
 
