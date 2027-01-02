@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【agreeee】the illusion of choice #calliolive](https://www.youtube.com/watch?v=F3Al9stpN-s)
+🔴 LIVE (title) - [【KINGDOM HEARTS -HD 1.5+2.5 ReMIX-】この世界が、本当に、本物なのか。pt. 1 (日本語) ※ネタバレあり#calliolive](https://www.youtube.com/watch?v=GX82k2GejDs)
 
-![封面](https://i3.ytimg.com/vi/F3Al9stpN-s/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/GX82k2GejDs/maxresdefault.jpg)
 
 ---
 
