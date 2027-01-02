@@ -1,8 +1,8 @@
 # 最新视频/直播
 
-🔴 LIVE (title) - [【HAPPY NEW YEAR 2027】Shrine Visit and Singing!! #calliolive](https://www.youtube.com/watch?v=3apWIm330no)
+🔴 LIVE (title) - [【agreeee】the illusion of choice #calliolive](https://www.youtube.com/watch?v=F3Al9stpN-s)
 
-![封面](https://i3.ytimg.com/vi/3apWIm330no/maxresdefault.jpg)
+![封面](https://i3.ytimg.com/vi/F3Al9stpN-s/maxresdefault.jpg)
 
 ---
 
